@@ -1,0 +1,24 @@
+    var lines = File.ReadLines(Path);
+        SortedDictionary<string, int> dic = new();
+        SortedList<string, int> listy = new();
+
+        foreach (var line in lines)
+        {
+            while (line.Trim() != "}")
+            {
+
+                Console.WriteLine($"line is {line}");
+                break;
+            }
+            if (!line.Contains(":")) continue;
+
+            string searchBy = line.Split(':')[0].Trim();
+            string searchByValue = line.Split(':')[1].Trim();
+
+            Console.WriteLine($"item loop through searchBy {searchBy}, searchByValue {searchByValue}, line {line}, sortByParam {sortByParam}");
+            if (searchBy == sortByParam)
+            {
+                Console.WriteLine($"item found {searchBy}");
+                // use try parse for safety - ecveptions handling 
+                listy.Add(searchBy, int.Parse(searchByValue));
+            }

@@ -1,0 +1,14 @@
+/home/majd/Downloads/Polaron/polaron-technical-exercise-senior/Polaron_Test/bin/Debug/net10.0/Polaron_Test
+/home/majd/Downloads/Polaron/polaron-technical-exercise-senior/Polaron_Test/bin/Debug/net10.0/Polaron_Test.deps.json
+/home/majd/Downloads/Polaron/polaron-technical-exercise-senior/Polaron_Test/bin/Debug/net10.0/Polaron_Test.runtimeconfig.json
+/home/majd/Downloads/Polaron/polaron-technical-exercise-senior/Polaron_Test/bin/Debug/net10.0/Polaron_Test.dll
+/home/majd/Downloads/Polaron/polaron-technical-exercise-senior/Polaron_Test/bin/Debug/net10.0/Polaron_Test.pdb
+/home/majd/Downloads/Polaron/polaron-technical-exercise-senior/Polaron_Test/obj/Debug/net10.0/Polaron_Test.GeneratedMSBuildEditorConfig.editorconfig
+/home/majd/Downloads/Polaron/polaron-technical-exercise-senior/Polaron_Test/obj/Debug/net10.0/Polaron_Test.AssemblyInfoInputs.cache
+/home/majd/Downloads/Polaron/polaron-technical-exercise-senior/Polaron_Test/obj/Debug/net10.0/Polaron_Test.AssemblyInfo.cs
+/home/majd/Downloads/Polaron/polaron-technical-exercise-senior/Polaron_Test/obj/Debug/net10.0/Polaron_Test.csproj.CoreCompileInputs.cache
+/home/majd/Downloads/Polaron/polaron-technical-exercise-senior/Polaron_Test/obj/Debug/net10.0/Polaron_Test.dll
+/home/majd/Downloads/Polaron/polaron-technical-exercise-senior/Polaron_Test/obj/Debug/net10.0/refint/Polaron_Test.dll
+/home/majd/Downloads/Polaron/polaron-technical-exercise-senior/Polaron_Test/obj/Debug/net10.0/Polaron_Test.pdb
+/home/majd/Downloads/Polaron/polaron-technical-exercise-senior/Polaron_Test/obj/Debug/net10.0/Polaron_Test.genruntimeconfig.cache
+/home/majd/Downloads/Polaron/polaron-technical-exercise-senior/Polaron_Test/obj/Debug/net10.0/ref/Polaron_Test.dll
