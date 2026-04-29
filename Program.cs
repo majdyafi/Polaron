@@ -5,7 +5,7 @@ public class MyData
 
 
     public int status { get; set; }
-    public string request_time { get; set; } = string.Empty;
+    public double request_time { get; set; }
     public int body_bytes_sent { get; set; }
 
 }
@@ -15,6 +15,7 @@ internal class Program
 {
     private const string Path = "Data/requests.log";
     private const string sortByParam = "\"request_time\"";
+    private static SortedList<string, double> sortedRquests = new();
 
     private static void Main(string[] args)
     {
@@ -25,7 +26,14 @@ internal class Program
         {
             var singleObj = JsonSerializer.Deserialize<MyData>(line);
             if (singleObj != null)
-                Console.WriteLine($"request_time = {singleObj.request_time}");
+                sortedRquests.Add(Guid.NewGuid().ToString(), singleObj.request_time);
+        }
+
+        var n = 10;
+        var count = Math.Min(n, sortedRquests.Count);
+        for (var i = sortedRquests.Count - 1; i >= sortedRquests.Count - count; i--)
+        {
+            Console.WriteLine(sortedRquests.Values[i]);
         }
     }
 
